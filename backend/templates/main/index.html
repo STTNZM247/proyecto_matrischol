@@ -1,0 +1,83 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MatriSchol - Plataforma Institucional</title>
+        <link rel="stylesheet" href="{% static 'css/style.css' %}">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header class="navbar">
+            <div class="logo">
+                <img src="{% static 'img/inicio/logo.png' %}" alt="Logo MatriSchol">
+                <h1>MatriSchol</h1>
+            </div>
+            <nav class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#inicio">Matriculas2026</a>
+                <a href="#vision">Visión</a>
+                <a href="#mision">Misión</a>
+                <a href="#quienes">Quiénes somos</a>
+                <a href="#contacto">Contacto</a>
+                <a href="{% url 'login' %}">Iniciar Sesión</a>
+            </nav>
+        </header>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h2>La educación digital al alcance de todos</h2>
+                <p>MatriSchol facilita el proceso de matrícula para instituciones, estudiantes y acudientes en toda Colombia.</p>
+                <a href="#" class="btn">Explorar plataforma</a>
+            </div>
+            <div class="hero-img">
+
+                <img src="{% static 'img/inicio/Banner educativo MTRIS.png' %}" alt="Banner educativo">
+            </div>
+        </section>
+        <section id="vision" class="section">
+            <div class="section-text">
+                <h2>Visión</h2>
+                <p>Ser la plataforma líder en transformación digital de procesos educativos, optimizando la gestión escolar y fortaleciendo la comunicación entre instituciones y familias.</p>
+            </div>
+            <div class="section-img">
+                <img src="{% static 'img/inicio/Vision MTRIS.jpeg' %}" alt="Visión institucional">
+            </div>
+        </section>
+        <section id="mision" class="section reverse">
+            <div class="section-text">
+                <h2>Misión</h2>
+                <p>Promover la inclusión digital en el sistema educativo mediante herramientas tecnológicas seguras, accesibles y eficientes para el proceso de matrícula.</p>
+            </div>
+            <div class="section-img">
+                <img src="{% static 'img/inicio/Mision MTRIS.jpg' %}" alt="Misión institucional">
+            </div>
+        </section>
+        <section id="quienes" class="about">
+            <h2>Quiénes somos</h2>
+            <p>Somos un equipo comprometido con la innovación educativa. MatriSchol nace para mejorar la experiencia de las instituciones, los estudiantes y los acudientes en la gestión académica.</p>
+            <div class="about-imgs">
+                <img src="{% static 'img/inicio/QUIENES SOMOS MTRIS.png' %}" alt="Equipo MatriSchol">
+            </div>
+        </section>
+        <section id="contacto" class="contact">
+            <h2>Contáctanos</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p>📍 Bogotá, Colombia</p>
+                    <p>📞 +57 300 123 4567</p>
+                    <p>📧 contacto@matrischol.edu.co</p>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Nombre completo" required>
+                    <input type="email" placeholder="Correo electrónico" required>
+                    <textarea rows="4" placeholder="Mensaje..." required></textarea>
+                    <button type="submit" class="btn">Enviar mensaje</button>
+                </form>
+            </div>
+        </section>
+        <footer class="footer">
+            <p>© 2025 MatriSchol. Todos los derechos reservados.</p>
+        </footer>
+    </body>
+</html>
